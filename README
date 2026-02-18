@@ -1,0 +1,18 @@
+Questo progetto riguarda una semplice calcolatrice di rete in grado di:
+- Convertire una subnet mask dal formato dot decimal("Esempio 255.255.255.0") in cidr("Esempio /24")
+- Convertire una subnet mask dal formato cidr in dot decimal
+- Convertire subnet mask in wildcard mask o maschera Jolly
+- Individuare indirizzo di rete a partire da indirizzo ip e subnet mask 
+- Individuare indirizzo di broadcast a partire da indirizzo ip e subnet mask
+
+------ ISTRUZIONI------------
+
+
+
+
+------------------------------
+
+Questo progetto è in collaborazione con la classe SCALOM054 from Generation Italy and Accademia del Levante:
+
+DOCENTE: Mezzina Pasquale Massimo
+Studenti: Veronica, Matteo, Lorenzo, Samuele, Marzieh, Umberto, Yusuf, Gabriele, Sebastiano, Valentino, Stefano, Vittorio, Cesare, Jennifer, Mouamed, Francesco, Massimo.
